@@ -38,13 +38,13 @@ Your task is to containerize this existing application using Docker. You need to
 
 ## Starting the Application
 
-- To build the docker image run the command:
+- To build the docker image run the command: docker build -t docker-pocker .
 
 ```bash
 
 ```
 
-- To run your docker container in port 3000 run the command:
+- To run your docker container in port 3000 run the command: docker run -p docker-pocker
 
 ```bash
 
@@ -53,7 +53,9 @@ Your task is to containerize this existing application using Docker. You need to
 ## Reflection Question
 **Answer the following question in the space below**: How does containerization with Docker differ from using virtual machines, and why might a development team choose Docker containers over VMs for deploying applications like the one you just containerized?
 
-
+**Answer:**
+Containerization certainly makes the job easier in many ways when compared to virtual machines. Docker containerization reduces the issue of dealing with an overwhelming amount of apps and platforms at the same time by reducing the installation and running of multiple components to one single line of command.
+The amount of time and energy saved would certainly make Docker worthy of being the favored choice for development teams.
 
 ## Application Requirements for Docker
 
