@@ -57,6 +57,9 @@ Your task is to containerize this existing application using Docker. You need to
 Containerization certainly makes the job easier in many ways when compared to virtual machines. Docker containerization reduces the issue of dealing with an overwhelming amount of apps and platforms at the same time by reducing the installation and running of multiple components to one single line of command.
 The amount of time and energy saved would certainly make Docker worthy of being the favored choice for development teams.
 
+**Link to Screenshots:** 
+[Week 6 Assignment 4.pdf](https://github.com/user-attachments/files/36303459/Week.6.Assignment.4.pdf)
+
 ## Application Requirements for Docker
 
 Your Dockerfile should ensure:
